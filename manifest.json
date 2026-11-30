@@ -1,0 +1,9 @@
+{
+  "name": "FUTEBOL PLAY GLOBAL",
+  "short_name": "Futebol Play",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#07110f",
+  "theme_color": "#071b16",
+  "description": "Agenda, placares e links oficiais para acompanhar futebol."
+}

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#071b16">
+  <meta name="description" content="Futebol Play Global: agenda, placares e links oficiais para acompanhar futebol.">
+  <title>FUTEBOL PLAY GLOBAL</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <style>
+    :root{color-scheme:dark;--bg:#07110f;--panel:#10221d;--line:#244238;--green:#21d07a;--muted:#a9beb5}
+    *{box-sizing:border-box}body{margin:0;background:linear-gradient(160deg,#071b16,#07110f 55%);color:#f4fff9;font:16px system-ui,Arial,sans-serif}
+    header{padding:25px 18px 20px;background:#071b16;border-bottom:1px solid var(--line)}
+    .wrap{max-width:900px;margin:auto} .brand{display:flex;align-items:center;gap:12px}
+    .ball{font-size:34px}h1{font-size:22px;line-height:1.1;margin:0;letter-spacing:.4px}header p{color:var(--muted);margin:8px 0 0;font-size:14px}
+    main{padding:18px;max-width:900px;margin:auto}.hero{background:linear-gradient(120deg,#123d2c,#10221d);border:1px solid #286447;border-radius:18px;padding:20px;margin-bottom:18px}
+    .tag{display:inline-block;color:#062015;background:var(--green);font-weight:800;font-size:11px;padding:5px 9px;border-radius:20px}
+    h2{font-size:18px;margin:0 0 12px}.hero h2{font-size:23px;margin:10px 0 6px}.muted{color:var(--muted);font-size:14px;line-height:1.5}
+    .actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:15px}button,.btn{border:0;border-radius:10px;padding:11px 15px;font-weight:750;background:var(--green);color:#062015;text-decoration:none;cursor:pointer}
+    .secondary{background:#203a31;color:#effff6;border:1px solid #315b49}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:12px 0 22px}
+    .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:15px}.card h3{font-size:16px;margin:0 0 7px}
+    .card p{font-size:13px;color:var(--muted);line-height:1.45;margin:0 0 12px}.card a{font-size:13px;color:var(--green);font-weight:700}
+    .notice{border-left:3px solid var(--green);padding:10px 13px;background:#0d201a;color:var(--muted);font-size:13px;line-height:1.5}
+    footer{text-align:center;color:#8ca79b;font-size:12px;padding:25px 18px}
+    #install{display:none} .plans{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    @media(max-width:520px){.plans{grid-template-columns:1fr}h1{font-size:19px}}
+  </style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="brand"><div class="ball">⚽</div><div><h1>FUTEBOL PLAY GLOBAL</h1><div class="muted">O futebol do mundo em um só lugar</div></div></div>
+</div></header>
+<main>
+  <section class="hero">
+    <span class="tag">VERSÃO INICIAL • GRATUITA</span>
+    <h2>Seu ponto de encontro com o futebol</h2>
+    <div class="muted">Consulte a agenda, acompanhe placares e encontre opções oficiais para assistir aos jogos.</div>
+    <div class="actions"><button id="install">Instalar aplicativo</button><a class="btn secondary" href="#onde-assistir">Onde assistir</a></div>
+  </section>
+
+  <h2>🌍 Competições em destaque</h2>
+  <div class="grid">
+    <article class="card"><h3>🇧🇷 Futebol brasileiro</h3><p>Campeonatos nacionais e copas do Brasil.</p><a href="https://www.cbf.com.br/" target="_blank" rel="noopener">Site oficial da CBF ↗</a></article>
+    <article class="card"><h3>🏆 UEFA</h3><p>Competições europeias de clubes e seleções.</p><a href="https://www.uefa.com/" target="_blank" rel="noopener">Site oficial da UEFA ↗</a></article>
+    <article class="card"><h3>🌎 FIFA</h3><p>Competições internacionais e calendário mundial.</p><a href="https://www.fifa.com/" target="_blank" rel="noopener">Site oficial da FIFA ↗</a></article>
+    <article class="card"><h3>🇺🇸 Concacaf</h3><p>Futebol da América do Norte, Central e Caribe.</p><a href="https://www.concacaf.com/" target="_blank" rel="noopener">Site oficial da Concacaf ↗</a></article>
+  </div>
+
+  <h2 id="onde-assistir">📺 Onde assistir legalmente</h2>
+  <div class="grid">
+    <article class="card"><h3>FIFA+</h3><p>Consulte partidas e conteúdos disponibilizados oficialmente na plataforma. A disponibilidade varia por país e competição.</p><a href="https://www.plus.fifa.com/" target="_blank" rel="noopener">Acessar FIFA+ ↗</a></article>
+    <article class="card"><h3>Confederações e clubes</h3><p>Confira os canais oficiais das competições e dos clubes para encontrar informações de transmissão.</p><a href="https://www.cbf.com.br/" target="_blank" rel="noopener">Consultar CBF ↗</a></article>
+  </div>
+
+  <h2>⭐ Planos de acesso</h2>
+  <div class="plans">
+    <article class="card"><h3>Gratuito</h3><p>Agenda, links oficiais e informações básicas.</p><strong>R$ 0</strong></article>
+    <article class="card"><h3>Premium — em breve</h3><p>Recursos avançados, favoritos e alertas personalizados. Pagamento e liberação automática ainda serão integrados.</p><strong>A definir</strong></article>
+  </div>
+  <p class="notice">Aviso: este aplicativo não hospeda nem retransmite vídeos. Os links levam a páginas de terceiros. Só serão divulgadas transmissões autorizadas e disponíveis na região do usuário. O acesso Premium ainda não está à venda nesta versão.</p>
+</main>
+<footer>FUTEBOL PLAY GLOBAL • Projeto independente. Marcas e transmissões pertencem aos respectivos titulares.</footer>
+<script>
+  let installPrompt;
+  const installButton=document.getElementById('install');
+  window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();installPrompt=e;installButton.style.display='inline-block'});
+  installButton.addEventListener('click',async()=>{if(!installPrompt)return;installPrompt.prompt();await installPrompt.userChoice;installPrompt=null;installButton.style.display='none'});
+  if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));}
+</script>
+</body></html>
